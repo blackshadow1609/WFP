@@ -2,8 +2,14 @@
 #include <Windows.h>
 #include <fwpmu.h>
 #include <stdio.h>
+//Filtering traffic
+#include <AccCtrl.h>
+#include <AclAPI.h>
 
 #pragma comment(lib, "fwpuclnt.lib")
+//Filtering traffic
+#pragma comment(lib, "advapi32.lib")
+
 
 #define EXIT_ON_ERROR(fnName)\
 	if(result != ERROR_SUCCESS)\
@@ -111,4 +117,6 @@ void main()
 {
 	using namespace std;
 	setlocale(LC_ALL, "");
+
+
 }

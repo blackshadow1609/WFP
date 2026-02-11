@@ -4,4 +4,5 @@
     <Platform Name="x86" />
   </Configurations>
   <Project Path="D:/Users/wwwbl/source/repos/WFP/WFP/WFP.vcxproj" Id="10a9bdd1-d643-403d-971d-7891ce2c0c79" />
+  <Project Path="DisplayingNetEvents/DisplayingNetEvents.vcxproj" Id="6e0df9eb-93fc-4ef7-bfb0-54ece97460cb" />
 </Solution>
